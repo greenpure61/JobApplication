@@ -1,4 +1,4 @@
-# JobEz
+# JobApplication
 
 > Generate tailored cover letters and CVs/résumés from a job posting and your background — powered by Claude.
 
@@ -20,7 +20,7 @@ A local app that writes cover letters and CVs/résumés from a job posting and y
 
 ## 🚀 Setup
 
-1. Add your Anthropic API key to `.env` (already gitignored):
+1. Add your Anthropic API key to `.env`:
    ```
    ANTHROPIC_API_KEY=sk-ant-...
    ```
